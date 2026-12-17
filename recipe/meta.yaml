@@ -3,7 +3,7 @@
 
 package:
   name: r-cropcircles
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e12803e20b8cfd9baa2237b91a064f34b20b2f74dd52cd3c166dbedff02b7e99
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
